@@ -64,3 +64,8 @@ coverage/
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+
+# Ignore the deployment script
+DEPLOYMENT_GITHUB_PAGES.md
+DEPLOYMENT_PRODUCTION.md
