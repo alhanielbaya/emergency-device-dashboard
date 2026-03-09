@@ -1,0 +1,41 @@
+# Docker ignore file for .NET API
+# Prevents unnecessary files from being copied into Docker context
+
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuration files with secrets
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+README.md
+
+# Docker files (not needed in build context)
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Misc
+.DS_Store
+Thumbs.db
